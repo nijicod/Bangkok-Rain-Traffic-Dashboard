@@ -15,4 +15,3 @@ A self-contained Google Colab notebook and interactive Streamlit dashboard explo
 
 ## Scope & Limitations
 * Estimates **vehicle detections per image** rather than traffic speed, travel time, or congestion severity.
-* Retains a 127-frame night quarantine on Camera 139; detector outputs have not undergone independent bounding-box accuracy validation.
